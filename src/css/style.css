@@ -1,0 +1,103 @@
+.header {
+  width: 1440px;
+  height: 140px;
+  box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.02);
+  background: rgba(255, 255, 255, 1);
+  display: flex;
+}
+
+.dekoor-img {
+  width: 160.98px;
+  height: 48px;
+  margin-left: 100px;
+  margin-top: 46px;
+}
+
+.about-us-header {
+  color: rgba(0, 0, 0, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  position: absolute;
+  margin-left: 462px;
+  margin-top: 58px;
+}
+
+.furniture-header {
+  color: rgba(0, 0, 0, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  margin-left: 594px;
+  margin-top: 58px;
+  position: absolute;
+}
+
+.arrow-down-img {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  margin-left: 670px;
+  margin-top: 58px;
+}
+
+.partnerships-header {
+  color: rgba(0, 0, 0, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  position: absolute;
+  margin-left: 758px;
+  margin-top: 58px;
+}
+
+.contact-header {
+  color: rgba(0, 0, 0, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  position: absolute;
+  margin-left: 918px;
+  margin-top: 58px;
+}
+
+.sign-up-button {
+  width: 107px;
+  height: 48px;
+  border-radius: 8px;
+  background: rgba(229, 240, 182, 1);
+  margin-left: 1169px;
+  position: absolute;
+  margin-top: 46px;
+}
+
+.sign-up-button-text {
+  color: rgba(47, 36, 31, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  margin-left: 24px;
+}
+
+.bag-img {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  margin-left: 1292px;
+  margin-top: 46px;
+}
