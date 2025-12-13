@@ -102,7 +102,7 @@
   margin-top: 46px;
 }
 
-.first-section {
+.the-king-of-furniture {
   width: 1440px;
   height: 709px;
 }
@@ -157,7 +157,7 @@
   margin-top: 28px;
 }
 
-.search-catalog-h2 {
+.search-catalog-title {
   position: absolute;
   color: rgba(85, 59, 51, 1);
   font-family: Inter;
@@ -170,7 +170,7 @@
   margin-top: 22px;
 }
 
-.watch-videos-h2 {
+.watch-videos-title {
   position: absolute;
   color: rgba(85, 59, 51, 1);
   font-family: Inter;
@@ -193,7 +193,7 @@
   margin-top: 413px;
 }
 
-.t329dollars-h2 {
+.t329dollars-title {
   color: rgba(47, 36, 31, 1);
   font-family: Inter;
   font-size: 24px;
@@ -204,7 +204,7 @@
   margin: 8px 0px 0px 16px;
 }
 
-.sofa-h2 {
+.sofa-title {
   color: rgba(255, 255, 255, 1);
   font-family: Inter;
   font-size: 64px;
@@ -226,7 +226,7 @@
   margin-top: 566px;
 }
 
-.viev-details-h2 {
+.viev-details-title {
   color: rgba(255, 255, 255, 1);
   font-family: Inter;
   font-size: 16px;
