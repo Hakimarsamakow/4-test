@@ -1,0 +1,246 @@
+.header {
+  width: 1440px;
+  height: 140px;
+  box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.02);
+  background: rgba(255, 255, 255, 1);
+  display: flex;
+}
+
+.dekoor-img {
+  width: 160.98px;
+  height: 48px;
+  margin-left: 100px;
+  margin-top: 46px;
+}
+
+.about-us-header {
+  color: rgba(0, 0, 0, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  position: absolute;
+  margin-left: 462px;
+  margin-top: 58px;
+}
+
+.furniture-header {
+  color: rgba(0, 0, 0, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  margin-left: 594px;
+  margin-top: 58px;
+  position: absolute;
+}
+
+.arrow-down-img {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  margin-left: 670px;
+  margin-top: 58px;
+}
+
+.partnerships-header {
+  color: rgba(0, 0, 0, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  position: absolute;
+  margin-left: 758px;
+  margin-top: 58px;
+}
+
+.contact-header {
+  color: rgba(0, 0, 0, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  position: absolute;
+  margin-left: 918px;
+  margin-top: 58px;
+}
+
+.sign-up-button {
+  width: 107px;
+  height: 48px;
+  border-radius: 8px;
+  background: rgba(229, 240, 182, 1);
+  margin-left: 1169px;
+  position: absolute;
+  margin-top: 46px;
+}
+
+.sign-up-button-text {
+  color: rgba(47, 36, 31, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -1%;
+  text-align: left;
+  margin-left: 24px;
+}
+
+.bag-img {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  margin-left: 1292px;
+  margin-top: 46px;
+}
+
+.the-king-of-furniture {
+  width: 1440px;
+  height: 709px;
+}
+
+.the-king-furniture {
+  font-family: Inter;
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 87px;
+  letter-spacing: -1%;
+  text-align: left;
+  margin-top: 160px;
+  margin-left: 142px;
+  position: absolute;
+}
+
+.search-catalog-button {
+  width: 344px;
+  height: 80px;
+  border-radius: 12px;
+  background: rgba(229, 240, 182, 1);
+  margin-top: 469px;
+  margin-left: 142px;
+  position: absolute;
+}
+
+.watch-videos-button {
+  box-sizing: border-box;
+  border: 1px solid rgba(85, 59, 51, 1);
+  border-radius: 12px;
+  margin-top: 469px;
+  margin-left: 510px;
+  position: absolute;
+  width: 344px;
+  height: 80px;
+}
+
+.sofa-img {
+  position: absolute;
+  left: 926px;
+}
+
+.search-pic {
+  margin-left: 45px;
+  margin-top: 28px;
+  position: absolute;
+}
+
+.play-circle-pic {
+  position: absolute;
+  margin-left: 62px;
+  margin-top: 28px;
+}
+
+.search-catalog-title {
+  position: absolute;
+  color: rgba(85, 59, 51, 1);
+  font-family: Inter;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 85px;
+  margin-top: 22px;
+}
+
+.watch-videos-title {
+  position: absolute;
+  color: rgba(85, 59, 51, 1);
+  font-family: Inter;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 102px;
+  margin-top: 22px;
+}
+
+.t329dollars-button {
+  width: 93px;
+  height: 52px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  position: absolute;
+  margin-left: 966px;
+  margin-top: 413px;
+}
+
+.t329dollars-title {
+  color: rgba(47, 36, 31, 1);
+  font-family: Inter;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin: 8px 0px 0px 16px;
+}
+
+.sofa-title {
+  color: rgba(255, 255, 255, 1);
+  font-family: Inter;
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 77px;
+  letter-spacing: 0%;
+  text-align: left;
+  position: absolute;
+  margin-top: 8px;
+}
+
+.view-details-button {
+  width: 197px;
+  height: 56px;
+  border-radius: 12px;
+  background: rgba(47, 36, 31, 1);
+  margin-left: 966px;
+  position: absolute;
+  margin-top: 566px;
+}
+
+.viev-details-title {
+  color: rgba(255, 255, 255, 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 24px;
+  margin-top: 16px;
+  position: absolute;
+}
+
+.chevron-right {
+  position: absolute;
+  margin-left: 149px;
+  margin-top: 16px;
+}
