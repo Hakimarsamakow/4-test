@@ -105,6 +105,7 @@
 .the-king-of-furniture {
   width: 1440px;
   height: 709px;
+  margin-bottom: 0px;
 }
 
 .the-king-furniture {
@@ -216,7 +217,6 @@
   }
 }
 
-
 .view-details-button {
   width: 197px;
   height: 56px;
@@ -244,4 +244,99 @@
   position: absolute;
   margin-left: 149px;
   margin-top: 16px;
+}
+
+.why-choose-us-section {
+  width: 1441px;
+  height: 486px;
+  background: rgba(47, 36, 31, 1);
+  margin-top: 0px;
+}
+
+.why-choose-us-title {
+  color: rgba(229, 240, 182, 1);
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  position: absolute;
+  margin-left: 142px;
+  margin-top: 72px;
+}
+
+.we-care-about-title {
+  color: rgba(229, 240, 182, 1);
+  font-family: Inter;
+  font-style: Bold;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 77px;
+  letter-spacing: -1%;
+  text-align: left;
+  margin-top: 148px;
+  margin-left: 142px;
+  position: absolute;
+}
+
+.magnifier {
+  margin-left: 142px;
+  margin-top: 358px;
+  position: absolute;
+}
+
+.manufactured-with-title {
+  color: rgba(229, 240, 182, 1);
+  font-family: Inter;
+  font-style: Bold;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 198px;
+  margin-top: 342px;
+  position: absolute;
+}
+
+.five-img {
+  position: absolute;
+  margin-top: 358px;
+  margin-left: 539px;
+}
+
+.five-years-of-title {
+  color: rgba(229, 240, 182, 1);
+  font-family: Inter;
+  font-style: Bold;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 595px;
+  margin-top: 342px;
+  position: absolute;
+}
+
+.shop-img {
+  position: absolute;
+  margin-left: 949px;
+  margin-top: 358px;
+}
+
+.twenty-years-title {
+  color: rgba(229, 240, 182, 1);
+  font-family: Inter;
+  font-style: Bold;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1005px;
+  margin-top: 358px;
+  position: absolute;
 }
