@@ -340,3 +340,61 @@
   margin-top: 358px;
   position: absolute;
 }
+
+.partnered-brands-section {
+  width: 1440px;
+  height: 305px;
+}
+
+.twenty-five-title {
+  color: rgba(47, 36, 31, 1);
+  font-family: Inter;
+  font-style: Bold;
+  font-size: 96px;
+  font-weight: 700;
+  line-height: 116px;
+  letter-spacing: -5%;
+  text-align: left;
+  position: absolute;
+  margin-left: 142px;
+  margin-top: 80px;
+}
+
+.partnered-brands {
+  text-transform: uppercase;
+  color: rgba(47, 36, 31, 1);
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 29px;
+  letter-spacing: 0%;
+  text-align: left;
+  position: absolute;
+  margin-left: 142px;
+  margin-top: 196px;
+}
+
+.gusto-img {
+  margin-top: 126px;
+  margin-left: 537px;
+  position: absolute;
+}
+
+.stripe-img {
+  margin-top: 126px;
+  margin-left: 731px;
+  position: absolute;
+}
+
+.treehouse-img {
+  margin-top: 126px;
+  margin-left: 907px;
+  position: absolute;
+}
+
+.upwork-img {
+  margin-top: 126px;
+  margin-left: 1174px;
+  position: absolute;
+}
