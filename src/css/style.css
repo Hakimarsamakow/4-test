@@ -550,3 +550,137 @@
   margin-left: 16px;
   margin-top: 20px;
 }
+
+.this-month-section {
+  width: 1440px;
+  height: 782px;
+  background: rgba(47, 36, 31, 1);
+}
+
+.our-products-title {
+  color: rgba(229, 240, 182, 1);
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: -1%;
+  text-align: left;
+  text-transform: uppercase;
+  margin-left: 142px;
+  margin-top: 80px;
+  position: absolute;
+}
+
+.this-month-title {
+  color: rgba(229, 240, 182, 1);
+  font-family: Inter;
+  font-style: Bold;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 58px;
+  letter-spacing: -1%;
+  text-align: left;
+  margin-left: 142px;
+  margin-top: 124px;
+  position: absolute;
+}
+
+.see-more-button {
+  width: 153px;
+  height: 52px;
+  border-radius: 12px;
+  background: rgba(229, 240, 182, 1);
+  margin-left: 1144px;
+  margin-top: 105px;
+  position: absolute;
+}
+
+.button-text {
+  color: rgba(47, 36, 31, 1);
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  text-transform: uppercase;
+  margin-left: 36px;
+  margin-top: 14px;
+}
+
+.green-sofa {
+  margin-top: 230px;
+  margin-left: -130px;
+  position: absolute;
+}
+
+.white-square {
+  margin-left: -700px;
+  position: absolute;
+}
+
+.white-chair-img {
+  position: absolute;
+  margin-left: 207px;
+  margin-top: 230px;
+}
+
+.r329-dollars-div {
+  width: 93px;
+  height: 52px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  position: absolute;
+  margin-left: 231px;
+  margin-top: 548px;
+}
+
+.r329-dollar-title {
+  color: rgba(47, 36, 31, 1);
+  font-family: Inter;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin: 8px 0px 0px 16px;
+}
+
+.und-chair-title {
+  color: rgba(255, 255, 255, 1);
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 58px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 231px;
+  margin-top: 608px;
+  position: absolute;
+}
+
+.orange-sofa-img {
+  position: absolute;
+  margin-left: 597px;
+  margin-top: 230px;
+}
+
+.table-img {
+  position: absolute;
+  margin-left: 933px;
+  margin-top: 230px;
+}
+
+.shelves-img {
+  position: absolute;
+  margin-left: 1269px;
+  margin-top: 230px;
+}
+
+.white-square-2 {
+  margin-left: 1440px;
+  position: absolute;
+}
