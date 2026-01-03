@@ -127,6 +127,25 @@
   margin-top: 469px;
   margin-left: 142px;
   position: absolute;
+
+  .search-catalog-title {
+    position: absolute;
+    color: rgba(85, 59, 51, 1);
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-left: 85px;
+    margin-top: 22px;
+  }
+
+  .search-pic {
+    margin-left: 45px;
+    margin-top: 28px;
+    position: absolute;
+  }
 }
 
 .watch-videos-button {
@@ -145,29 +164,10 @@
   left: 926px;
 }
 
-.search-pic {
-  margin-left: 45px;
-  margin-top: 28px;
-  position: absolute;
-}
-
 .play-circle-pic {
   position: absolute;
   margin-left: 62px;
   margin-top: 28px;
-}
-
-.search-catalog-title {
-  position: absolute;
-  color: rgba(85, 59, 51, 1);
-  font-family: Inter;
-  font-size: 24px;
-  font-weight: 400;
-  line-height: 36px;
-  letter-spacing: 0%;
-  text-align: left;
-  margin-left: 85px;
-  margin-top: 22px;
 }
 
 .watch-videos-title {
@@ -191,30 +191,31 @@
   position: absolute;
   margin-left: 966px;
   margin-top: 413px;
+
+  .t329dollars-title {
+    color: rgba(47, 36, 31, 1);
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin: 8px 0px 0px 16px;
+  }
+
+  .sofa-title {
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 77px;
+    letter-spacing: 0%;
+    text-align: left;
+    position: absolute;
+    margin-top: 8px;
+  }
 }
 
-.t329dollars-title {
-  color: rgba(47, 36, 31, 1);
-  font-family: Inter;
-  font-size: 24px;
-  font-weight: 400;
-  line-height: 36px;
-  letter-spacing: 0%;
-  text-align: left;
-  margin: 8px 0px 0px 16px;
-}
-
-.sofa-title {
-  color: rgba(255, 255, 255, 1);
-  font-family: Inter;
-  font-size: 64px;
-  font-weight: 400;
-  line-height: 77px;
-  letter-spacing: 0%;
-  text-align: left;
-  position: absolute;
-  margin-top: 8px;
-}
 
 .view-details-button {
   width: 197px;
