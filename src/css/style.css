@@ -748,3 +748,254 @@
   margin-top: 354px;
   position: absolute;
 }
+
+.footer {
+  width: 1440px;
+  height: 398px;
+}
+
+.dekoor-img {
+  position: absolute;
+  margin-left: 100px;
+  margin-top: 83.5px;
+  width: 97.26px;
+  height: 29px;
+}
+
+.dekoor-is-a-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  position: absolute;
+  margin-left: 100px;
+  margin-top: 141px;
+}
+
+.copyright-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  position: absolute;
+  margin-left: 100px;
+  margin-top: 286px;
+}
+
+.support-title {
+  color: var(--Landing Page UI - Ray/Black, rgba(16, 24, 40, 1));
+  font-family: Inter;
+  font-style: Medium;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  position: absolute;
+  margin-left: 850px;
+  margin-top: 90px;
+}
+
+.social-media-title {
+  color: var(--Landing Page UI - Ray/Black, rgba(16, 24, 40, 1));
+  font-family: Inter;
+  font-style: Medium;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  position: absolute;
+  margin-left: 1046px;
+  margin-top: 90px;
+}
+
+.about-us-title {
+  color: var(--Landing Page UI - Ray/Black, rgba(16, 24, 40, 1));
+  font-family: Inter;
+  font-style: Medium;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  position: absolute;
+  margin-left: 1220px;
+  margin-top: 90px;
+}
+
+.faq-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 850px;
+  margin-top: 139px;
+  position: absolute;
+}
+
+.shipping-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 850px;
+  margin-top: 188px;
+  position: absolute;
+}
+
+.care-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 850px;
+  margin-top: 237px;
+  position: absolute;
+}
+
+.redeem-warranty-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 850px;
+  margin-top: 286px;
+  position: absolute;
+}
+
+.instagramm-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1046px;
+  margin-top: 139px;
+  position: absolute;
+}
+
+.facebook-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1046px;
+  margin-top: 188px;
+  position: absolute;
+}
+
+.twitter-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1046px;
+  margin-top: 237px;
+  position: absolute;
+}
+
+.tiktok-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1046px;
+  margin-top: 286px;
+  position: absolute;
+}
+
+.our-story-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1220px;
+  margin-top: 139px;
+  position: absolute;
+}
+
+.designer-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1220px;
+  margin-top: 188px;
+  position: absolute;
+}
+
+.craftmanship-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1220px;
+  margin-top: 237px;
+  position: absolute;
+}
+
+.sustainability-title {
+  color: var(--Landing Page UI - Ray/Grey Text, rgba(102, 112, 133, 1));
+  font-family: Inter;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 1220px;
+  margin-top: 286px;
+  position: absolute;
+}
